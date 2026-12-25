@@ -1,0 +1,17 @@
+# 大型目录/二进制不纳入版本控制
+models/
+llama.cpp-master/
+llama.cpp.zip
+bw
+*.so
+*.gguf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# 系统/编辑器
+.DS_Store
+*.log
